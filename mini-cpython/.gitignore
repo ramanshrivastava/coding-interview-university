@@ -1,0 +1,46 @@
+# Build artifacts
+build/
+bin/
+*.o
+*.a
+*.so
+*.dylib
+
+# Executables
+mini-python
+test_*
+
+# Editor files
+*.swp
+*.swo
+*~
+.*.swp
+.vscode/
+.idea/
+*.sublime-*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Debug files
+*.dSYM/
+vgcore.*
+callgrind.out.*
+cachegrind.out.*
+core
+core.*
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# Documentation build
+docs/_build/
